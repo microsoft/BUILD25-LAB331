@@ -30,7 +30,7 @@ This workshop has been built to teach you foundational concepts for using reason
 
 - What a reasoning model is and how to use DeepSeek R1
 -  How to use reasoning models with tools like [Tavily](https://app.tavily.com) web search for optimum search results
-- What [LangGraph](https://www.langchain.com/langgraph) is and how to implement reflection style archictecture with it
+- What [LangGraph](https://www.langchain.com/langgraph) is and how to implement reflection style architecture with it
 - How to use LangGraph to perform iterative research cycles to build comprehensive knowledge
 - How to deploy the final application
 
